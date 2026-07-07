@@ -47,7 +47,8 @@ const actionCards = [
 const API_URL =
   window.location.hostname === "localhost"
     ? "http://localhost:5000"
-    : "https://easy-quixada-srv-1.onrender.com";
+    : "hhttps://tdweb20206-01-easy-quixada-srv.onrender.com";
+    
 
 console.log("API URL:", API_URL);
 
